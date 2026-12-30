@@ -1,4 +1,4 @@
-# Vitals Storefront Audit
+# Vitals
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Vitals Storefront Audit is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vitals.app/
+Vitals is an all-in-one Shopify app suite operated by APPSOLVE SRL (Bucharest, Romania) that replaces a merchant's app stack with a single subscription and script, covering reviews, bundles, upsells, cart drawer, email and SMS and other conversion tools. It also offers Vitals MCP, which connects Claude, ChatGPT, Gemini or Grok assistants to a merchant's Shopify store; the MCP registry lists it as Vitals Storefront Audit.
+
+**Areas:** Company · Shopify · E-Commerce · Conversion Optimization · MCP · Storefront · Marketing
+
+## Vitals on APIs.io
+
+Everything profiled for Vitals is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vitals-app/](https://apis.io/providers/vitals-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Vitals Storefront Audit MCP](https://apis.io/apis/vitals-app/vitals-storefront-audit-mcp/) — Public, read-only remote MCP server (Streamable HTTP) that audits any public Shopify storefront URL without login, reporting its theme, publicly visible…
+- [Vitals MCP](https://apis.io/apis/vitals-app/vitals-mcp/) — Remote MCP server that connects Claude, ChatGPT, Gemini or Grok to a merchant's Shopify store running Vitals, to ask about sessions, reviews and upsells and…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [audit_shopify_store input](https://apis.io/schemas/vitals-app/vitals-app-audit-shopify-store-input/)
+
+#### Examples (1)
+
+Example requests and responses.
+
+- [Vitals Storefront Audit Mcp Tools List](https://apis.io/examples/vitals-app/vitals-app-storefront-audit-mcp-tools-list/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vitals Authentication](https://apis.io/security/vitals-app/vitals-app-authentication/)
+- [Vitals Domain Security](https://apis.io/security/vitals-app/vitals-app-domain-security/)
+- [Vitals Trust Center](https://apis.io/security/vitals-app/vitals-app-trust-center/)
+- [Vitals Vulnerability Disclosure](https://apis.io/security/vitals-app/vitals-app-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Vitals Scopes](https://apis.io/scopes/vitals-app/vitals-app-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Vitals Plans Pricing](https://apis.io/plans/vitals-app/vitals-app-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Vitals Rate Limits](https://apis.io/rate-limits/vitals-app/vitals-app-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vitals.app/)
+- [Documentation](https://help.vitals.app/collection/10000-guides)
+- [Pricing](https://vitals.app/pricing)
+- [Support](https://help.vitals.app/)
+- [Changelog](https://vitals.app/changelog)
+- [Blog](https://vitals.app/blog)
+- [Security](https://vitals.app/security)
+- [Terms of service](https://vitals.app/legal/terms-of-use)
+- [Privacy policy](https://vitals.app/legal/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 37.4** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 16.3 |
+| Contract governance | 0.0 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 54.9 |
+
+**Agent readiness 27.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | deployed |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 42.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vitals-app/](https://apis.io/providers/vitals-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vitals: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vitals-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
